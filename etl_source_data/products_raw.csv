@@ -1,0 +1,8 @@
+product_id,product_name,category,unit_price,currency
+P-101,Wireless Mouse,Electronics,799.0,INR
+P-102,Keyboard,Electronics,1299.0,INR
+P-103,Water Bottle,Home,399.0,INR
+P-104,Office Chair,Furniture,5499.0,INR
+P-105,Notebook,Stationery,99.0,INR
+P-106,USB-C Cable,electronics,249.0,INR
+P-107,Desk Lamp,Home,899.0,INR
